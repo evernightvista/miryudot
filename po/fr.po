@@ -1,0 +1,162 @@
+# French translations for miryudot.
+msgid ""
+msgstr ""
+"Project-Id-Version: miryudot 45.0.0\n"
+"Language: fr\n"
+"PO-Revision-Date: 2026-11-18 00:00+0800\n"
+"Last-Translator: Miryu <maintainer@example.com>\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "manage the Miryu configuration for niri and Noctalia"
+msgstr "Gérer la configuration Miryu pour niri et Noctalia"
+
+msgid "install the niri and Noctalia configuration files"
+msgstr "Installer les fichiers de configuration niri et Noctalia"
+
+msgid "remove the configuration files but keep the backups"
+msgstr "Supprimer les fichiers de configuration mais conserver les sauvegardes"
+
+msgid "remove the configuration files and all backups"
+msgstr "Supprimer les fichiers de configuration et toutes les sauvegardes"
+
+msgid "update the .kdl files of the niri configuration"
+msgstr "Mettre à jour les fichiers .kdl de la configuration niri"
+
+msgid "validate ~/.config/niri/config.kdl"
+msgstr "Valider ~/.config/niri/config.kdl"
+
+msgid "language for messages"
+msgstr "Langue des messages"
+
+msgid "Installing configuration files"
+msgstr "Installation des fichiers de configuration"
+
+msgid "Source directory not found: {path}"
+msgstr "Répertoire source introuvable : {path}"
+
+msgid "Backing up {path} to {target}"
+msgstr "Sauvegarde de {path} vers {target}"
+
+msgid "failed to create directory {path}: {error}"
+msgstr "Impossible de créer le répertoire {path} : {error}"
+
+msgid "failed to move {path}: {error}"
+msgstr "Échec du déplacement de {path} : {error}"
+
+msgid "failed to copy {path}: {error}"
+msgstr "Échec de la copie de {path} : {error}"
+
+msgid "Installed niri configuration to {path}"
+msgstr "Configuration niri installée dans {path}"
+
+msgid "Installed Noctalia state to {path}"
+msgstr "État Noctalia installé dans {path}"
+
+msgid "Installation finished"
+msgstr "Installation terminée"
+
+msgid "Removed {path}"
+msgstr "{path} supprimé"
+
+msgid "{path} does not exist, nothing to remove"
+msgstr "{path} n'existe pas, rien à supprimer"
+
+msgid "failed to remove {path}: {error}"
+msgstr "Échec de la suppression de {path} : {error}"
+
+msgid "Removed backup {path}"
+msgstr "Sauvegarde {path} supprimée"
+
+msgid "No backups found"
+msgstr "Aucune sauvegarde trouvée"
+
+msgid "Prune finished"
+msgstr "Nettoyage terminé"
+
+msgid "Configuration is not installed, run 'miryudot install' first: {path}"
+msgstr "La configuration n'est pas installée, exécutez d'abord 'miryudot install' : {path}"
+
+msgid "Updating .kdl files from {path}"
+msgstr "Mise à jour des fichiers .kdl depuis {path}"
+
+msgid "failed to read {path}: {error}"
+msgstr "Échec de la lecture de {path} : {error}"
+
+msgid "Updated {path}"
+msgstr "{path} mis à jour"
+
+msgid "Added {path}"
+msgstr "{path} ajouté"
+
+msgid "Preserved user file: {path}"
+msgstr "Fichier utilisateur conservé : {path}"
+
+msgid "Orphaned file (kept): {path}"
+msgstr "Fichier orphelin (conservé) : {path}"
+
+msgid "Configuration is already up to date"
+msgstr "La configuration est déjà à jour"
+
+msgid "Update finished"
+msgstr "Mise à jour terminée"
+
+msgid "Configuration file not found: {path}"
+msgstr "Fichier de configuration introuvable : {path}"
+
+msgid "Configuration is valid: {path}"
+msgstr "La configuration est valide : {path}"
+
+msgid "Configuration is invalid: {path}"
+msgstr "La configuration est invalide : {path}"
+
+msgid "niri validation failed"
+msgstr "La validation par niri a échoué"
+
+msgid "niri was not found, checking the KDL syntax only"
+msgstr "niri est introuvable, seule la syntaxe KDL est vérifiée"
+
+msgid "Usage: {usage}"
+msgstr "Utilisation : {usage}"
+
+msgid "Commands:"
+msgstr "Commandes :"
+
+msgid "Options:"
+msgstr "Options :"
+
+msgid "Print help"
+msgstr "Afficher l'aide"
+
+msgid "Print version"
+msgstr "Afficher la version"
+
+msgid "Print this message or the help of the given subcommand(s)"
+msgstr "Afficher ce message ou l'aide de la ou des sous-commandes indiquées"
+
+msgid "Unknown command or option: {name}"
+msgstr "Commande ou option inconnue : {name}"
+
+msgid "Did you mean {name}?"
+msgstr "Vouliez-vous dire {name} ?"
+
+msgid "A value is required for {option}"
+msgstr "Une valeur est requise pour {option}"
+
+msgid "Invalid command line"
+msgstr "Ligne de commande invalide"
+
+msgid "For more information, try '--help'."
+msgstr "Pour plus d'informations, essayez '--help'."
+
+msgid "value"
+msgstr "valeur"
+
+msgid "Error:"
+msgstr "Erreur :"
+
+msgid "HOME is not set"
+msgstr "HOME n'est pas défini"

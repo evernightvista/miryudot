@@ -1,0 +1,162 @@
+# Traditional Chinese translations for miryudot.
+msgid ""
+msgstr ""
+"Project-Id-Version: miryudot 45.0.0\n"
+"Language: zh_TW\n"
+"PO-Revision-Date: 2026-11-18 00:00+0800\n"
+"Last-Translator: Miryu <maintainer@example.com>\n"
+"Language-Team: Traditional Chinese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "manage the Miryu configuration for niri and Noctalia"
+msgstr "管理 niri 與 Noctalia 的 Miryu 設定"
+
+msgid "install the niri and Noctalia configuration files"
+msgstr "安裝 niri 與 Noctalia 設定檔"
+
+msgid "remove the configuration files but keep the backups"
+msgstr "刪除設定檔但保留備份"
+
+msgid "remove the configuration files and all backups"
+msgstr "刪除設定檔及所有備份"
+
+msgid "update the .kdl files of the niri configuration"
+msgstr "更新 niri 設定中的 .kdl 檔案"
+
+msgid "validate ~/.config/niri/config.kdl"
+msgstr "驗證 ~/.config/niri/config.kdl"
+
+msgid "language for messages"
+msgstr "訊息語言"
+
+msgid "Installing configuration files"
+msgstr "正在安裝設定檔"
+
+msgid "Source directory not found: {path}"
+msgstr "找不到來源目錄：{path}"
+
+msgid "Backing up {path} to {target}"
+msgstr "正在將 {path} 備份到 {target}"
+
+msgid "failed to create directory {path}: {error}"
+msgstr "無法建立目錄 {path}：{error}"
+
+msgid "failed to move {path}: {error}"
+msgstr "移動 {path} 失敗：{error}"
+
+msgid "failed to copy {path}: {error}"
+msgstr "複製 {path} 失敗：{error}"
+
+msgid "Installed niri configuration to {path}"
+msgstr "已將 niri 設定安裝到 {path}"
+
+msgid "Installed Noctalia state to {path}"
+msgstr "已將 Noctalia 狀態安裝到 {path}"
+
+msgid "Installation finished"
+msgstr "安裝完成"
+
+msgid "Removed {path}"
+msgstr "已刪除 {path}"
+
+msgid "{path} does not exist, nothing to remove"
+msgstr "{path} 不存在，無需刪除"
+
+msgid "failed to remove {path}: {error}"
+msgstr "刪除 {path} 失敗：{error}"
+
+msgid "Removed backup {path}"
+msgstr "已刪除備份 {path}"
+
+msgid "No backups found"
+msgstr "找不到備份"
+
+msgid "Prune finished"
+msgstr "清理完成"
+
+msgid "Configuration is not installed, run 'miryudot install' first: {path}"
+msgstr "設定尚未安裝，請先執行 'miryudot install'：{path}"
+
+msgid "Updating .kdl files from {path}"
+msgstr "正在從 {path} 更新 .kdl 檔案"
+
+msgid "failed to read {path}: {error}"
+msgstr "讀取 {path} 失敗：{error}"
+
+msgid "Updated {path}"
+msgstr "已更新 {path}"
+
+msgid "Added {path}"
+msgstr "已新增 {path}"
+
+msgid "Preserved user file: {path}"
+msgstr "已保留使用者檔案：{path}"
+
+msgid "Orphaned file (kept): {path}"
+msgstr "孤立檔案（已保留）：{path}"
+
+msgid "Configuration is already up to date"
+msgstr "設定已是最新"
+
+msgid "Update finished"
+msgstr "更新完成"
+
+msgid "Configuration file not found: {path}"
+msgstr "找不到設定檔：{path}"
+
+msgid "Configuration is valid: {path}"
+msgstr "設定有效：{path}"
+
+msgid "Configuration is invalid: {path}"
+msgstr "設定無效：{path}"
+
+msgid "niri validation failed"
+msgstr "niri 驗證失敗"
+
+msgid "niri was not found, checking the KDL syntax only"
+msgstr "找不到 niri，僅檢查 KDL 語法"
+
+msgid "Usage: {usage}"
+msgstr "用法：{usage}"
+
+msgid "Commands:"
+msgstr "指令："
+
+msgid "Options:"
+msgstr "選項："
+
+msgid "Print help"
+msgstr "顯示說明"
+
+msgid "Print version"
+msgstr "顯示版本"
+
+msgid "Print this message or the help of the given subcommand(s)"
+msgstr "顯示此訊息或指定子指令的說明"
+
+msgid "Unknown command or option: {name}"
+msgstr "未知的指令或選項：{name}"
+
+msgid "Did you mean {name}?"
+msgstr "您是指 {name} 嗎？"
+
+msgid "A value is required for {option}"
+msgstr "{option} 需要一個值"
+
+msgid "Invalid command line"
+msgstr "命令列無效"
+
+msgid "For more information, try '--help'."
+msgstr "如需更多資訊，請嘗試 '--help'。"
+
+msgid "value"
+msgstr "值"
+
+msgid "Error:"
+msgstr "錯誤："
+
+msgid "HOME is not set"
+msgstr "未設定 HOME 環境變數"

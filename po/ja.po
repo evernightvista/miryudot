@@ -1,0 +1,162 @@
+# Japanese translations for miryudot.
+msgid ""
+msgstr ""
+"Project-Id-Version: miryudot 45.0.0\n"
+"Language: ja\n"
+"PO-Revision-Date: 2026-11-18 00:00+0800\n"
+"Last-Translator: Miryu <maintainer@example.com>\n"
+"Language-Team: Japanese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "manage the Miryu configuration for niri and Noctalia"
+msgstr "niri と Noctalia の Miryu 設定を管理します"
+
+msgid "install the niri and Noctalia configuration files"
+msgstr "niri と Noctalia の設定ファイルをインストールします"
+
+msgid "remove the configuration files but keep the backups"
+msgstr "設定ファイルを削除しますが、バックアップは保持します"
+
+msgid "remove the configuration files and all backups"
+msgstr "設定ファイルとすべてのバックアップを削除します"
+
+msgid "update the .kdl files of the niri configuration"
+msgstr "niri 設定の .kdl ファイルを更新します"
+
+msgid "validate ~/.config/niri/config.kdl"
+msgstr "~/.config/niri/config.kdl を検証します"
+
+msgid "language for messages"
+msgstr "メッセージの言語"
+
+msgid "Installing configuration files"
+msgstr "設定ファイルをインストールしています"
+
+msgid "Source directory not found: {path}"
+msgstr "ソースディレクトリが見つかりません: {path}"
+
+msgid "Backing up {path} to {target}"
+msgstr "{path} を {target} にバックアップしています"
+
+msgid "failed to create directory {path}: {error}"
+msgstr "ディレクトリ {path} を作成できませんでした: {error}"
+
+msgid "failed to move {path}: {error}"
+msgstr "{path} の移動に失敗しました: {error}"
+
+msgid "failed to copy {path}: {error}"
+msgstr "{path} のコピーに失敗しました: {error}"
+
+msgid "Installed niri configuration to {path}"
+msgstr "niri 設定を {path} にインストールしました"
+
+msgid "Installed Noctalia state to {path}"
+msgstr "Noctalia の状態を {path} にインストールしました"
+
+msgid "Installation finished"
+msgstr "インストールが完了しました"
+
+msgid "Removed {path}"
+msgstr "{path} を削除しました"
+
+msgid "{path} does not exist, nothing to remove"
+msgstr "{path} は存在しません。削除するものはありません"
+
+msgid "failed to remove {path}: {error}"
+msgstr "{path} の削除に失敗しました: {error}"
+
+msgid "Removed backup {path}"
+msgstr "バックアップ {path} を削除しました"
+
+msgid "No backups found"
+msgstr "バックアップが見つかりません"
+
+msgid "Prune finished"
+msgstr "整理が完了しました"
+
+msgid "Configuration is not installed, run 'miryudot install' first: {path}"
+msgstr "設定がインストールされていません。先に 'miryudot install' を実行してください: {path}"
+
+msgid "Updating .kdl files from {path}"
+msgstr "{path} から .kdl ファイルを更新しています"
+
+msgid "failed to read {path}: {error}"
+msgstr "{path} の読み取りに失敗しました: {error}"
+
+msgid "Updated {path}"
+msgstr "{path} を更新しました"
+
+msgid "Added {path}"
+msgstr "{path} を追加しました"
+
+msgid "Preserved user file: {path}"
+msgstr "ユーザーファイルを保持しました: {path}"
+
+msgid "Orphaned file (kept): {path}"
+msgstr "孤立したファイル (保持): {path}"
+
+msgid "Configuration is already up to date"
+msgstr "設定はすでに最新です"
+
+msgid "Update finished"
+msgstr "更新が完了しました"
+
+msgid "Configuration file not found: {path}"
+msgstr "設定ファイルが見つかりません: {path}"
+
+msgid "Configuration is valid: {path}"
+msgstr "設定は有効です: {path}"
+
+msgid "Configuration is invalid: {path}"
+msgstr "設定が無効です: {path}"
+
+msgid "niri validation failed"
+msgstr "niri による検証に失敗しました"
+
+msgid "niri was not found, checking the KDL syntax only"
+msgstr "niri が見つかりません。KDL の構文のみを確認します"
+
+msgid "Usage: {usage}"
+msgstr "使用法: {usage}"
+
+msgid "Commands:"
+msgstr "コマンド:"
+
+msgid "Options:"
+msgstr "オプション:"
+
+msgid "Print help"
+msgstr "ヘルプを表示します"
+
+msgid "Print version"
+msgstr "バージョンを表示します"
+
+msgid "Print this message or the help of the given subcommand(s)"
+msgstr "このメッセージ、または指定したサブコマンドのヘルプを表示します"
+
+msgid "Unknown command or option: {name}"
+msgstr "不明なコマンドまたはオプション: {name}"
+
+msgid "Did you mean {name}?"
+msgstr "{name} のことですか?"
+
+msgid "A value is required for {option}"
+msgstr "{option} には値が必要です"
+
+msgid "Invalid command line"
+msgstr "コマンドラインが無効です"
+
+msgid "For more information, try '--help'."
+msgstr "詳細は '--help' を実行してください。"
+
+msgid "value"
+msgstr "値"
+
+msgid "Error:"
+msgstr "エラー:"
+
+msgid "HOME is not set"
+msgstr "HOME が設定されていません"
