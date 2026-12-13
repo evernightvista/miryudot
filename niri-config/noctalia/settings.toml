@@ -117,13 +117,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/usr/share/wallpapers/Nova/contents/images/3840x2160.jxl"
+    path = "/usr/share/wallpapers/Nova/contents/images/3840x2160.webp"
 
     [wallpaper.last]
-    path = "/usr/share/wallpapers/Nova/contents/images/3840x2160.jxl"
+    path = "/usr/share/wallpapers/Nova/contents/images/3840x2160.webp"
 
     [wallpaper.monitors.Virtual-1]
-    path = "/usr/share/wallpapers/Nova/contents/images/3840x2160.jxl"
+    path = "/usr/share/wallpapers/Nova/contents/images/3840x2160.webp"
 
 [widget.clock]
 format = "{:%D %H:%M:%S}"
