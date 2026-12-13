@@ -69,6 +69,17 @@ pub fn install(paths: &Paths, i18n: &I18n) -> Result<(), String> {
         wrap_path(i18n, "Installed Noctalia state to {path}", &noctalia)
     );
 
+    for target in [&niri, &noctalia] {
+        fsutil::make_scripts_executable(target).map_err(|error| {
+            wrap_error(
+                i18n,
+                "failed to set executable permissions on {path}: {error}",
+                target,
+                error,
+            )
+        })?;
+    }
+
     println!("{}", i18n.t("Installation finished"));
     Ok(())
 }
@@ -353,6 +364,35 @@ mod tests {
         assert!(paths.niri_config().join("binds.kdl").is_file());
         assert!(paths.noctalia_state().join("settings.json").is_file());
         assert!(!paths.backup_dir().exists());
+    }
+
+    #[test]
+    fn install_makes_shell_scripts_executable() {
+        use std::os::unix::fs::PermissionsExt;
+
+        let (_temp, paths) = sandbox();
+        fs::create_dir_all(paths.niri_source().join("scripts")).unwrap();
+        fs::write(
+            paths.niri_source().join("scripts/helper.sh"),
+            "#!/bin/sh\n",
+        )
+        .unwrap();
+        fs::create_dir_all(paths.noctalia_source().join("scripts")).unwrap();
+        fs::write(
+            paths.noctalia_source().join("scripts/hook.sh"),
+            "#!/bin/sh\n",
+        )
+        .unwrap();
+
+        install(&paths, &i18n()).unwrap();
+
+        for script in [
+            paths.niri_config().join("scripts/helper.sh"),
+            paths.noctalia_state().join("scripts/hook.sh"),
+        ] {
+            let mode = fs::metadata(&script).unwrap().permissions().mode();
+            assert_eq!(mode & 0o111, 0o111, "{script:?} is not executable");
+        }
     }
 
     #[test]

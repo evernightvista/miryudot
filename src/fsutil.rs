@@ -84,6 +84,27 @@ pub fn unique_path(base: PathBuf) -> PathBuf {
     }
 }
 
+/// Give every `.sh` file below `dir` executable permission for all users.
+pub fn make_scripts_executable(dir: &Path) -> io::Result<()> {
+    use std::os::unix::fs::PermissionsExt;
+
+    for entry in fs::read_dir(dir)? {
+        let entry = entry?;
+        let file_type = entry.file_type()?;
+        let path = entry.path();
+
+        if file_type.is_dir() {
+            make_scripts_executable(&path)?;
+        } else if file_type.is_file()
+            && path.extension().map(|ext| ext == "sh").unwrap_or(false)
+        {
+            let mode = entry.metadata()?.permissions().mode();
+            fs::set_permissions(&path, fs::Permissions::from_mode(mode | 0o111))?;
+        }
+    }
+    Ok(())
+}
+
 /// Collect all `.kdl` files below `root` as paths relative to `root`, sorted.
 pub fn collect_kdl(root: &Path) -> io::Result<Vec<PathBuf>> {
     let mut files = Vec::new();

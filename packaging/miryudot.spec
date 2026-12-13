@@ -3,7 +3,7 @@
 
 Name:           miryudot
 Version:        45.0.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Install and manage the Miryu dotfiles for niri and Noctalia
 License:        MIT
 URL:            https://github.com/evernightvista/miryudot
@@ -50,5 +50,8 @@ done
 %{_datadir}/miryudot
 
 %changelog
+* Sun Dec 13 2026 KairikiFedora <13278297951@sina.cn> - 45.0.1-2
+- Fix sh file permission
+
 * Wed Nov 18 2026 KairikiFedora <13278297951@sina.cn> - 45.0.0-1
 - Initial Release

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: miryudot 45.0.0\n"
 "Language: fr\n"
-"PO-Revision-Date: 2026-11-18 00:00+0800\n"
+"PO-Revision-Date: 2026-12-13 00:00+0800\n"
 "Last-Translator: Miryu <maintainer@example.com>\n"
 "Language-Team: French\n"
 "MIME-Version: 1.0\n"
@@ -49,6 +49,9 @@ msgstr "Échec du déplacement de {path} : {error}"
 
 msgid "failed to copy {path}: {error}"
 msgstr "Échec de la copie de {path} : {error}"
+
+msgid "failed to set executable permissions on {path}: {error}"
+msgstr "Échec de la définition des permissions exécutables sur {path} : {error}"
 
 msgid "Installed niri configuration to {path}"
 msgstr "Configuration niri installée dans {path}"

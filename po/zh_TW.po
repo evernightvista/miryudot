@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: miryudot 45.0.0\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-11-18 00:00+0800\n"
+"PO-Revision-Date: 2026-12-13 00:00+0800\n"
 "Last-Translator: Miryu <maintainer@example.com>\n"
 "Language-Team: Traditional Chinese\n"
 "MIME-Version: 1.0\n"
@@ -49,6 +49,9 @@ msgstr "移動 {path} 失敗：{error}"
 
 msgid "failed to copy {path}: {error}"
 msgstr "複製 {path} 失敗：{error}"
+
+msgid "failed to set executable permissions on {path}: {error}"
+msgstr "無法設定 {path} 的可執行權限：{error}"
 
 msgid "Installed niri configuration to {path}"
 msgstr "已將 niri 設定安裝到 {path}"
